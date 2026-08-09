@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Attendance data
+attendance.csv
+attendance.db
+attendance.xlsx
+
+# Personal face images
+images/*
+unknown_faces/*
+
+# Environment/secrets
+.env
